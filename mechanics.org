@@ -1,8 +1,6 @@
 
 mechanics:
 
-spikes: spikes are objects that when they touch the player will send them back to the spawn point.
-
 portals: these give the ability for the player to move between two spots instantly keep in mind though this does not null the block limit on  the entanglement mechanic.
 
 entanglement: this is one of the most important mechanics its basic function is to allow 1 object to control another but reversed this allows the player to move certain prefab objects using other prefabs but to limit this mechanic it only works a maximum of 2 block between the prefabs beside this anything goes but keep in mind it is easy to over use this mechanic so i would highly recommend that you find new ways to use it. 
